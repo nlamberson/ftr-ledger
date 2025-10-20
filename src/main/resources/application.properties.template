@@ -1,0 +1,15 @@
+spring.application.name=ftr-ledger
+server.port=7300
+
+# DB Configs
+spring.datasource.url=jdbc:postgresql://<hostname>:<port>/<database>
+spring.datasource.username=
+spring.datasource.password=
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.hibernate.ddl-auto=validate # 'validate' for production, 'update' for local
+#spring.jpa.show-sql=true   # enable only for local debugging
+
+# JWT Configuration
+jwt.secret=
